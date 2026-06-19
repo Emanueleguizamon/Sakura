@@ -1,0 +1,10 @@
+SakuraSite Beta 2.2
+
+Actualización incluida:
+- Tomo 1 reemplazado por la versión Manhwa definitiva (24 páginas).
+- Tomo 2 agregado (19 páginas).
+- Lector online dinámico: lector.html?tomo=1 y lector.html?tomo=2.
+- Botones de descarga PDF para ambos tomos.
+- Logo Mochi Studios actualizado.
+
+Subir todo el contenido de esta carpeta a Vercel.
