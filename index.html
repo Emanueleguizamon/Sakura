@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>桜が落ちる前に | Official Website Beta 2.2</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="intro-loader" id="introLoader">
+    <video class="intro-video" id="introVideo" autoplay muted playsinline preload="auto">
+      <source src="assets/logo-intro.mp4" type="video/mp4" />
+    </video>
+    <button class="skip-intro" id="skipIntro" data-i18n="skipIntro">Saltar intro</button>
+  </div>
+
+  <div class="petals" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <a class="brand" href="#inicio">桜が落ちる前に</a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú" data-i18n-aria="menuOpen">☰</button>
+    <nav id="mainNav">
+      <a href="#inicio" data-i18n="navInicio">Inicio</a>
+      <a href="#historia" data-i18n="navHistoria">Historia</a>
+      <a href="#personajes" data-i18n="navPersonajes">Personajes</a>
+      <a href="#aozora" data-i18n="navAozora">Aozora High</a>
+      <a href="#tomos" data-i18n="navTomos">Tomos</a>
+      <a href="#galeria" data-i18n="navGaleria">Galería</a>
+      <a href="#multimedia" data-i18n="navMultimedia">Multimedia</a>
+      <a href="#autor" data-i18n="navAutor">Autor</a>
+      <div class="lang-switch" aria-label="Selector de idioma"><button type="button" data-lang="es" class="active">ES</button><button type="button" data-lang="en">EN</button><button type="button" data-lang="jp">JP</button></div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero reveal" id="inicio">
+      <img src="assets/hero-logo.png" alt="桜が落ちる前に — Cuando las Hojas de Cerezo Caen" class="hero-banner" />
+      <div class="hero-release">
+        <span data-i18n="heroAvailable">Ya disponible</span>
+        <h1 data-i18n="heroTitle">Tomos 1 y 2 disponibles</h1>
+        <p data-i18n="heroText">Lee online los primeros dos tomos de <strong>桜が落ちる前に</strong>.</p>
+      </div>
+      <div class="hero-actions">
+        <a class="btn primary" href="lector.html?tomo=1" data-i18n="btnReadNow">Leer ahora</a>
+        <a class="btn" href="#galeria" data-i18n="btnGallery">Ver galería</a>
+        <a class="btn" href="#personajes" data-i18n="btnCharacters">Personajes</a>
+      </div>
+    </section>
+
+    <section class="section featured-art reveal" id="nueva-galeria">
+      <div class="featured-copy">
+        <span class="eyebrow" data-i18n="newGallery">Nueva galería disponible</span>
+        <h2 data-i18n="keyVisualTitle">Key Visual Oficial</h2>
+        <p data-i18n="keyVisualText">Explora ilustraciones exclusivas de Kaito, Hina, Ren y Yuki.</p>
+        <a class="btn primary" href="#galeria" data-i18n="btnGallery">Ver galería</a>
+      </div>
+      <a href="assets/gallery/key-visual-v2.webp" target="_blank" class="featured-image">
+        <img src="assets/gallery/key-visual-v2.webp" alt="Key Visual Oficial de 桜が落ちる前に" />
+      </a>
+    </section>
+
+    <section class="section story reveal" id="historia">
+      <span class="eyebrow" data-i18n="storyEyebrow">Historia</span>
+      <h2 data-i18n="storyTitle">El primer día que no quería llegar</h2>
+      <p data-i18n="storyP1">Kaito llega a <strong>Aozora High School</strong> decidido a pasar desapercibido. Para él, el primer día de clases no significa emoción ni nuevos comienzos: significa repetir una rutina que ya conoce demasiado bien.</p>
+      <p data-i18n="storyP2">Pero todo cambia cuando una clase de literatura lo cruza con <strong>Hina</strong>, una chica luminosa, impulsiva y obsesionada con Osamu Dazai. Entre libros, silencios incómodos y recuerdos que parecen no encajar, Kaito empieza a descubrir que su pasado no quedó tan lejos como creía.</p>
+      <p data-i18n="storyP3">En una escuela donde cada pétalo anuncia una despedida, algunas promesas todavía esperan ser recordadas.</p>
+    </section>
+
+    <section class="section characters-v2 reveal" id="personajes">
+      <span class="eyebrow" data-i18n="castEyebrow">Cast principal</span>
+      <h2 data-i18n="charactersTitle">Personajes</h2>
+      <p class="section-intro" data-i18n="charactersIntro">Conocé a los protagonistas de <strong>桜が落ちる前に</strong> a través de sus escenarios, frases y recuerdos.</p>
+
+      <div class="character-tabs" role="tablist" aria-label="Seleccionar personaje">
+        <button class="character-tab active" data-character="kaito" type="button">Kaito</button>
+        <button class="character-tab" data-character="hina" type="button">Hina</button>
+        <button class="character-tab" data-character="ren" type="button">Ren</button>
+        <button class="character-tab" data-character="yuki" type="button">Yuki</button>
+      </div>
+
+      <article class="character-stage theme-kaito" id="characterStage">
+        <div class="character-backdrop" id="characterBackdrop"></div>
+        <div class="character-copy">
+          <span class="character-role" id="characterRole">Aozora High School</span>
+          <h3 id="characterName">Kaito</h3>
+          <p id="characterDescription">Un estudiante reservado que intenta comenzar de nuevo en Aozora High School. Aunque parece distante, su pasado guarda recuerdos que aún no está preparado para enfrentar.</p>
+          <ul class="character-facts" id="characterFacts">
+            <li>Curso: 2-B</li><li>Intereses: Literatura, básquet</li>
+          </ul>
+          <blockquote id="characterQuote">“Algunas cosas se olvidan. Otras simplemente esperan.”</blockquote>
+        </div>
+        <div class="character-visual">
+          <img id="characterImage" src="assets/characters/kaito.png" alt="Kaito" />
+        </div>
+      </article>
+    </section>
+
+    <section class="section aozora reveal" id="aozora">
+      <span class="eyebrow" data-i18n="universeEyebrow">Universo</span>
+      <h2 data-i18n="aozoraTitle">Aozora High School</h2>
+      <p class="section-intro" data-i18n="aozoraIntro">Explorá las locaciones principales del universo: la escuela, los lugares íntimos de Kaito y los escenarios donde nacen los recuerdos.</p>
+      <div class="location-grid location-grid-v2">
+        <a class="location-card image-card" href="assets/aozora/aula-2b.webp" target="_blank"><img src="assets/aozora/aula-2b.webp" alt="Aula 2-B"><span>Aula 2-B</span><p>El salón donde comienza la nueva vida escolar de Kaito.</p></a>
+        <a class="location-card image-card" href="assets/aozora/club-literatura.webp" target="_blank"><img src="assets/aozora/club-literatura.webp" alt="Club de Literatura"><span>Club de Literatura</span><p>El refugio cálido donde los libros acercan a Kaito y Hina.</p></a>
+        <a class="location-card image-card" href="assets/aozora/gimnasio.webp" target="_blank"><img src="assets/aozora/gimnasio.webp" alt="Gimnasio"><span>Gimnasio</span><p>El lugar donde el pasado deportivo vuelve a respirar.</p></a>
+        <a class="location-card image-card" href="assets/aozora/pasillos.webp" target="_blank"><img src="assets/aozora/pasillos.webp" alt="Pasillos"><span>Pasillos</span><p>Encuentros inesperados, silencios y tardes doradas.</p></a>
+        <a class="location-card image-card" href="assets/aozora/patio-principal.webp" target="_blank"><img src="assets/aozora/patio-principal.webp" alt="Patio principal"><span>Patio principal</span><p>El corazón visual de Aozora High School.</p></a>
+        <a class="location-card image-card" href="assets/aozora/habitacion-kaito.webp" target="_blank"><img src="assets/aozora/habitacion-kaito.webp" alt="Habitación de Kaito"><span>Habitación de Kaito</span><p>Literatura, básquet y recuerdos que todavía pesan.</p></a>
+        <a class="location-card image-card" href="assets/aozora/casa-kaito.webp" target="_blank"><img src="assets/aozora/casa-kaito.webp" alt="Casa de Kaito"><span>Casa de Kaito</span><p>Un hogar tranquilo, modesto y lleno de detalles silenciosos.</p></a>
+        <a class="location-card image-card" href="assets/aozora/calle-comercial.webp" target="_blank"><img src="assets/aozora/calle-comercial.webp" alt="Calle comercial"><span>Calle comercial</span><p>Cafés, librerías y caminatas después de clase.</p></a>
+        <a class="location-card image-card" href="assets/aozora/estacion-tren.webp" target="_blank"><img src="assets/aozora/estacion-tren.webp" alt="Estación de tren"><span>Estación de tren</span><p>El punto de partida, regreso y promesas por cumplir.</p></a>
+        <a class="location-card image-card" href="assets/aozora/rio-puente.webp" target="_blank"><img src="assets/aozora/rio-puente.webp" alt="Río y puente peatonal"><span>Río y puente</span><p>Un lugar perfecto para confesiones, recuerdos y despedidas.</p></a>
+      </div>
+    </section>
+
+    <section class="section volumes reveal" id="tomos">
+      <span class="eyebrow" data-i18n="mangaEyebrow">Manga</span><h2 data-i18n="volumesTitle">Tomos</h2>
+      <div class="volume-grid">
+        <article class="volume-card volume-card-expanded">
+          <img class="volume-cover" src="assets/manga/tomo1/pagina-01.jpg" alt="Portada Tomo 1">
+          <div class="volume-copy"><h3>Tomo 1</h3><p data-i18n="volume1Subtitle"><strong>El primer día que no quería llegar</strong></p><p data-i18n="volume1Status">Estado: Disponible · 24 páginas</p><div class="volume-actions"><a class="btn primary" href="lector.html?tomo=1" data-i18n="btnReadOnline">Leer online</a><a class="btn" href="assets/tomo1.pdf" download data-i18n="btnDownload">Descargar PDF</a></div></div>
+        </article>
+        <article class="volume-card volume-card-expanded volume-new">
+          <img class="volume-cover" src="assets/manga/tomo2/pagina-01.jpg" alt="Portada Tomo 2">
+          <div class="volume-copy"><h3>Tomo 2</h3><p data-i18n="volume2Subtitle"><strong>El segundo día</strong></p><p data-i18n="volume2Status">Estado: Nuevo · Disponible · 19 páginas</p><div class="volume-actions"><a class="btn primary" href="lector.html?tomo=2" data-i18n="btnReadOnline">Leer online</a><a class="btn" href="assets/tomo2.pdf" download data-i18n="btnDownload">Descargar PDF</a></div></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section project-status reveal">
+      <span class="eyebrow" data-i18n="projectEyebrow">Proyecto en desarrollo</span>
+      <h2 data-i18n="projectTitle">Tomos 1 y 2 disponibles ahora</h2>
+      <p data-i18n="projectText">El Tomo 1 definitivo y el Tomo 2 ya están disponibles para leer online.</p>
+    </section>
+
+    <section class="section gallery reveal" id="galeria">
+      <span class="eyebrow" data-i18n="galleryEyebrow">Arte oficial</span><h2 data-i18n="galleryTitle">Galería Beta 2.2</h2>
+      <p class="section-intro" data-i18n="galleryIntro">Nueva selección visual con portadas actualizadas y ambos tomos disponibles.</p>
+      <div class="gallery-grid gallery-v2">
+        <a href="assets/gallery/tomo1-cover-new.webp" target="_blank" data-category="Tomo 1"><img src="assets/gallery/tomo1-cover-new.webp" alt="Nueva portada del Tomo 1"><span>Nueva portada Tomo 1</span></a>
+        <a href="assets/gallery/tomo1-back-new.webp" target="_blank" data-category="Tomo 1"><img src="assets/gallery/tomo1-back-new.webp" alt="Nueva contratapa del Tomo 1"><span>Nueva contratapa Tomo 1</span></a>
+        <a href="assets/gallery/tomo2-cover.webp" target="_blank" data-category="Tomo 2"><img src="assets/gallery/tomo2-cover.webp" alt="Portada del Tomo 2"><span>Portada Tomo 2</span></a>
+        <a href="assets/gallery/key-visual-v2.webp" target="_blank" data-category="Destacadas"><img src="assets/gallery/key-visual-v2.webp" alt="Key Visual Beta 2.0"><span>Key Visual Beta 2.0</span></a>
+        <a href="assets/gallery/sakura-group-v2.webp" target="_blank" data-category="Destacadas"><img src="assets/gallery/sakura-group-v2.webp" alt="Grupo bajo los cerezos"><span>Los cuatro bajo los cerezos</span></a>
+        <a href="assets/gallery/literature-club-poster.webp" target="_blank" data-category="Momentos"><img src="assets/gallery/literature-club-poster.webp" alt="Kaito y Hina en el Club de Literatura"><span>Club de Literatura</span></a>
+        <a href="assets/gallery/basketball-ren-kaito-v2.webp" target="_blank" data-category="Básquet"><img src="assets/gallery/basketball-ren-kaito-v2.webp" alt="Kaito y Ren básquet"><span>Kaito & Ren — Básquet</span></a>
+        <a href="assets/gallery/summer-festival-v2.webp" target="_blank" data-category="Festival"><img src="assets/gallery/summer-festival-v2.webp" alt="Festival de verano"><span>Festival de verano</span></a>
+        <a href="assets/gallery/summer-beach-v2.webp" target="_blank" data-category="Verano"><img src="assets/gallery/summer-beach-v2.webp" alt="Día de playa"><span>Summer Special</span></a>
+        <a href="assets/gallery/winter-special-v2.webp" target="_blank" data-category="Invierno"><img src="assets/gallery/winter-special-v2.webp" alt="Invierno en Aozora"><span>Winter Special</span></a>
+        <a href="assets/gallery/kaito-window.webp" target="_blank" data-category="Escenas"><img src="assets/gallery/kaito-window.webp" alt="Kaito junto a la ventana"><span>Kaito junto a la ventana</span></a>
+        <a href="assets/gallery/hina-book.webp" target="_blank" data-category="Escenas"><img src="assets/gallery/hina-book.webp" alt="Hina con el libro"><span>Hina con Dazai</span></a>
+        <a href="assets/gallery/ren-classroom.webp" target="_blank" data-category="Escenas"><img src="assets/gallery/ren-classroom.webp" alt="Ren entrando al aula"><span>Ren entra al salón</span></a>
+        <a href="assets/gallery/yuki-hallway.webp" target="_blank" data-category="Escenas"><img src="assets/gallery/yuki-hallway.webp" alt="Yuki en el pasillo"><span>Yuki al atardecer</span></a>
+      </div>
+    </section>
+
+    <section class="section reveal" id="multimedia"><span class="eyebrow" data-i18n="videoEyebrow">Video</span><h2 data-i18n="multimediaTitle">Multimedia</h2><video class="site-video" controls poster="assets/hero-logo.png"><source src="assets/logo-intro.mp4" type="video/mp4"></video></section>
+    <section class="section reveal" id="autor"><span class="eyebrow" data-i18n="authorEyebrow">Sobre el autor</span><h2>Emanuel Leguizamon</h2><p data-i18n="authorText">Creador de <em>桜が落ちる前に — Cuando las Hojas de Cerezo Caen</em>.</p><div class="author-studio"><img src="assets/mochi-logo.png" alt="Mochi Studios — Estudio & Editorial"><div><h3>Mochi Studios</h3><p data-i18n="studioText">Estudio & Editorial independiente.</p></div></div></section>
+  </main>
+  <footer><p>桜が落ちる前に</p><p data-i18n="subtitle">Cuando las Hojas de Cerezo Caen</p><small data-i18n="footerSmall">Official Website Beta 2.2 · © 2026 Emanuel Leguizamon · Mochi Studios</small></footer>
+  <script src="script.js"></script>
+</body>
+</html>
